@@ -3,7 +3,7 @@ window.SITE = {
   name: "Manoj Surya",
   oneLiner: "A real human. Book time, don't book a demo.",
   role: "builder",
-  primaryCta: { label: "Hire me", href: "https://topmate.io/manojsurya" },
+  primaryCta: { label: "Hire my time", href: "https://topmate.io/manojsurya" },
   links: {
     x: "https://x.com/manoj_surya_",
     linkedin: "https://www.linkedin.com/in/manojsurya",
